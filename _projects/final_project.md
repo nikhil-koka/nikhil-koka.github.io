@@ -1,12 +1,12 @@
 ---
-name: Seattle Reading Trends in Fantasy
+name: How Are Our Reading Habits Shaped by Our Environment?
 tools: [Python, Altair, Vega-Lite]
 image: assets/pngs/context1.png
 description: Exploring the popularity of fantasy subgenres in Seattle.
 custom_js: [vega.min, vega-lite.min, vega-embed.min, justcharts]
 ---
 
-# Seattle Reading Trends in Fantasy
+# How Are Our Reading Habits Shaped by Our Environment?
 
 **Author: Nikhil Koka**
 
