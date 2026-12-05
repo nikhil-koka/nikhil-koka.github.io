@@ -36,9 +36,19 @@ Source: Jeremy Ney (@AmericanInequality)
 
 <img src="{{ site.baseurl }}/assets/pngs/context2.png" width="100%">
 
-<img src="{{ site.baseurl }}/assets/pngs/context3.png" width="100%">
 
-On this visualization we can zoom out and take a wider look at what genres are generally published. In the graph we can see how many books were published to each genre as listed by Goodreads. Something interesting is how romance was consistently one of the most published genres, competing with fantasy every year. It could be that the increase in romance novels in fantasy is something that is simply because those two genres have just been incredibly popular recently and naturally have begun to have some overlap. However, I don't think that this rules out the possibility of the genre being a simpler read and therefore more appealing to many readers. In the other visualization, the bar chart, we can see how different genres were rated over the past five years. Two standouts for me in this graph are 2024 and 2026's ratings. The top three genres in 2024 could be due to the fact that 2024 was oneof th most influential election years and extremely political. This could mean that it was a year where there was a lot of high-quality historical books being published. This also ties into 2025 where the most highly rated book category was dystopia. This lends further credence to the idea that 2024's top genres were at least in some part due to politics. There has been an increase of people online comparing our current societal landscape as a dystopia, and it seems like that is being reflected in peoples reading habits. It also makes me wonder if, just as romance bled into the fantasy genre, if dystopia or historical elements will become more prevalent in fantasy. 
+On this visualization we can zoom out and take a wider look at what genres are generally published. In the graph we can see how many books were published to each genre as listed by Goodreads. Something interesting is how romance was consistently one of the most published genres, competing with fantasy every year. It could be that the increase in romance novels in fantasy is something that is simply because those two genres have just been incredibly popular recently and naturally have begun to have some overlap. However, I don't think that this rules out the possibility of the genre being a simpler read and therefore more appealing to many readers. 
+
+<a href="{{ site.baseurl }}/assets/pngs/context3.png" target="_blank">
+    <img src="{{ site.baseurl }}/assets/pngs/context3.png"
+         style="width: 150%; max-width: none; margin-left: -25%;">
+</a>
+
+<p style="text-align: center; font-size: 13px;">
+    Click the visualization to enlarge it.
+</p>
+
+In this visualization we can see how different genres were rated over the past five years. Two standouts for me in this graph are 2024 and 2026's ratings. The top three genres in 2024 could be due to the fact that 2024 was oneof th most influential election years and extremely political. This could mean that it was a year where there was a lot of high-quality historical books being published. This also ties into 2025 where the most highly rated book category was dystopia. This lends further credence to the idea that 2024's top genres were at least in some part due to politics. There has been an increase of people online comparing our current societal landscape as a dystopia, and it seems like that is being reflected in peoples reading habits. It also makes me wonder if, just as romance bled into the fantasy genre, if dystopia or historical elements will become more prevalent in fantasy. 
 
 Source: Zoe Droulias (Data from Goodreads)
 
