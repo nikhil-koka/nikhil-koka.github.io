@@ -6,7 +6,7 @@ description: Exploring the popularity of fantasy subgenres in Seattle.
 custom_js: [vega.min, vega-lite.min, vega-embed.min, justcharts]
 ---
 
-# Seattle Reading Trends in Fantasy.
+# Seattle Reading Trends in Fantasy
 
 **Author: Nikhil Koka**
 
